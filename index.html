@@ -1,42 +1,34 @@
 <!doctype html>
 <html lang="sq">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#b3262c">
-<meta name="description" content="Menyja e Abu Burger. Burgerë nga 2 € dhe ofertë: Chicken Burger, pomfrita e Coca-Cola për 3 €. Shiko menynë dhe çmimet.">
-<title>Abu Burger — Menyja</title><link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#b3262c">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Faqja e Abu Burger është përkohësisht e mbyllur. Për informata, na kontaktoni në +383 49 249 033.">
+<title>Abu Burger — Faqja përkohësisht e mbyllur</title>
+<style>
+:root{color-scheme:light;--red:#b3262c;--cream:#fbf6eb;--ink:#302521;--gold:#f6bf3d}
+*{box-sizing:border-box}body{margin:0;min-height:100svh;background:var(--cream);color:var(--ink);font-family:Arial,sans-serif;display:grid;place-items:center;padding:32px 20px;border-top:8px solid var(--red)}
+main{width:100%;max-width:560px;text-align:center;padding:36px 24px}
+.logo{display:block;width:100%;max-width:360px;height:auto;margin:0 auto 40px}
+.label{display:inline-block;background:#f6bf3d40;color:var(--red);padding:10px 16px;border-radius:30px;font-size:11px;font-weight:700;letter-spacing:1.6px}
+h1{font-size:clamp(32px,7vw,48px);line-height:1.12;letter-spacing:-1.5px;margin:24px 0 18px}
+p{font-size:16px;line-height:1.7;color:#746357;max-width:400px;margin:0 auto 28px}
+a{display:inline-block;background:var(--red);color:white;text-decoration:none;padding:17px 24px;border-radius:8px;font-size:16px;font-weight:700}
+a:hover{background:#932026}a:focus-visible{outline:3px solid var(--gold);outline-offset:5px}
+footer{margin-top:40px;font-size:12px;color:#746357}
+@media(max-width:380px){main{padding:24px 0}.logo{margin-bottom:28px}}
+</style>
 </head>
 <body>
-<header><a class="wordmark" href="./" aria-label="Abu Burger, kryefaqja">ABU<span>BURGER</span></a><span class="halal">✦ USHQIM HALLALL</span><a class="menu-link" href="#menyja">Menyja ↗</a></header>
 <main>
-<section class="hero"><div class="hero-copy"><p class="eyebrow">SHIJE E MADHE. ÇMIME TË VOGLA.</p><h1>Një kafshatë.<br><em>Plot shije.</em></h1><p class="intro">Burgeri yt i preferuar, pomfrita dhe diçka e freskët. Zgjedhja është e jotja.</p><a class="button" href="#menyja">Shiko menynë <span>↓</span></a><p class="small-note">Burgerë nga <strong>2,00 €</strong></p></div><div class="brand-panel"><span class="orbit">HALLALL • ABU BURGER •</span><img src="assets/logo.png" alt="Logoja Abu Burger — ushqim hallall" width="1000" height="600"><div class="brand-bottom"><span>SHIJE QË TË MBETET.</span><span>✦</span></div></div></section>
-<section id="menyja" class="menu-section">
-<div class="section-top"><div><p class="eyebrow">ZGJIDH TË PREFERUARËN</p><h2>Menyja jonë<span>.</span></h2></div><span class="price-note">Të gjitha çmimet janë në euro (€).</span></div>
-<nav class="tabs" aria-label="Kategoritë e menysë"><button class="active" data-filter="all" aria-pressed="true">Të gjitha</button><button data-filter="offer" aria-pressed="false">Ofertë <span aria-hidden="true">✦</span></button><button data-filter="burger" aria-pressed="false">Burgerë</button><button data-filter="sides" aria-pressed="false">Shtesa</button><button data-filter="drinks" aria-pressed="false">Pije</button></nav>
-<div class="menu-grid">
-<section class="menu-offer" data-category="offer" aria-labelledby="offer-title">
-<div class="offer-art" aria-hidden="true"><span class="offer-spark">✦</span><img class="offer-chicken" src="assets/chicken.webp" alt="" width="800" height="800"><img class="offer-fries" src="assets/fries.webp" alt="" width="800" height="800"><span class="offer-drink">+ Coca-Cola</span></div>
-<div class="offer-copy"><span class="offer-label">OFERTA JONË</span><h3 id="offer-title">Treshja plot shije.</h3><p class="offer-items">Chicken Burger + Pomfrita + Coca-Cola</p><div class="offer-pricing"><strong>3,00 €</strong></div></div>
-</section>
-<section class="menu-group burger-group" data-category="burger" aria-labelledby="burger-title">
-<div class="group-title"><span>01 /</span><h3 id="burger-title">Burgerë</h3><span class="icon" aria-hidden="true">♨</span></div>
-<div class="product-grid">
-<article class="product-card"><div class="product-photo"><img src="assets/classic.webp" alt="Burgeri klasik i Abu Burger" width="800" height="800" loading="lazy" decoding="async"></div><div class="product-info"><div class="product-title"><h4>Burger klasik</h4><strong>2,00 €</strong></div><p>Zgjedhja klasike.</p></div></article>
-<article class="product-card"><div class="product-photo"><img src="assets/chicken.webp" alt="Chicken Burger me sallatë dhe salcë" width="800" height="800" loading="lazy" decoding="async"></div><div class="product-info"><div class="product-title"><h4>Chicken Burger</h4><strong>2,00 €</strong></div><p>Për adhuruesit e pulës.</p></div></article>
-<article class="product-card"><div class="product-photo"><img src="assets/cheese.webp" alt="Cheese Burger i Abu Burger" width="800" height="800" loading="lazy" decoding="async"></div><div class="product-info"><div class="product-title"><h4>Cheese Burger</h4><strong>2,20 €</strong></div><p>Edhe më shumë shije.</p></div></article>
-</div>
-</section>
-<section class="menu-group sides-group" data-category="sides" aria-labelledby="sides-title">
-<div class="group-title"><span>02 /</span><h3 id="sides-title">Shtesa</h3><span class="icon" aria-hidden="true">✦</span></div>
-<div class="product-grid sides-grid">
-<article class="product-card"><div class="product-photo fries-photo"><img src="assets/fries.webp" alt="Pomfrita të arta në paketim Abu Burger" width="800" height="800" loading="lazy" decoding="async"></div><div class="product-info"><div class="product-title"><h4>Pomfrita</h4><strong>0,50 €</strong></div><p>Shoqëruesja e burgerit tënd.</p></div></article>
-<article class="product-card"><div class="product-photo"><img src="assets/egg.webp" alt="Vezë e skuqur" width="800" height="800" loading="lazy" decoding="async"></div><div class="product-info"><div class="product-title"><h4>Vezë</h4><strong>0,50 €</strong></div><p>Një shtesë për shijen tënde.</p></div></article>
-</div>
-</section>
-<section class="menu-group drinks" data-category="drinks" aria-labelledby="drinks-title"><div class="group-title"><span>03 /</span><h3 id="drinks-title">Pije</h3><span class="icon" aria-hidden="true">◒</span></div><article class="drink-row"><h4>Ajran</h4><strong>0,50 €</strong></article><article class="drink-row"><h4>Jogurt</h4><strong>0,50 €</strong></article><article class="drink-row"><h4>Ujë</h4><strong>0,50 €</strong></article><article class="drink-row"><h4>Coca-Cola</h4><strong>1,00 €</strong></article><article class="drink-row"><h4>Coca-Cola Zero</h4><strong>1,00 €</strong></article></section>
-</div>
-<p class="allergy">Për përbërësit dhe alergjenët, pyet stafin para se të porosisësh.</p>
-</section>
-<section class="closing"><span aria-hidden="true">✦</span><h2>Shije e mirë.<br>Pa shumë fjalë.</h2><p>Faleminderit që zgjodhe Abu Burger.<br>Të bëftë mirë!</p></section>
+<img class="logo" src="/assets/logo.png" alt="Abu Burger" width="1983" height="793">
+<span class="label">ABU BURGER</span>
+<h1>Faqja është përkohësisht e mbyllur.</h1>
+<p>Menyja digjitale për momentin nuk është në dispozicion. Për informata, na kontaktoni.</p>
+<a href="tel:+38349249033">Na telefononi: +383 49 249 033</a>
+<footer>Faleminderit për mirëkuptimin.</footer>
 </main>
-<footer><span>© <span id="year">2026</span> Abu Burger</span><span>Menyja digjitale · Me shije, gjithmonë.</span></footer><div class="site-credit"><span>Kontakto Abu Burger</span> <a href="tel:+38349249033">+383 49 249 033 ↗</a></div><script src="menu.js"></script>
-</body></html>
+</body>
+</html>
